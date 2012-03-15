@@ -1,5 +1,13 @@
-Welcome to the TurfWidget wiki!
+# Welcome to the TurfWidget wiki!
 
-[Download latest build](https://github.com/andjo/TurfWidget/raw/master/misc/TurfWidget.apk) 
+[Download](https://github.com/andjo/TurfWidget/downloads)
+
+**Version history**
+
+0.3.0
+
+* Working. :-) Updated for moved servers.
+* All new graphics, made for high dpi screens.
+
 
 ![Screenshot](https://github.com/andjo/TurfWidget/raw/master/misc/Screenshot.png)
