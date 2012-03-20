@@ -4,6 +4,11 @@
 
 **Version history**
 
+0.3.2
+
+* Added option to disable auto update. [#8](https://github.com/andjo/TurfWidget/issues/8)
+* Some minor cosmetic updates. [#13](https://github.com/andjo/TurfWidget/issues/13), [#14](https://github.com/andjo/TurfWidget/issues/14)
+
 0.3.1
 
 * Updated minimum size. [Issue #11](https://github.com/andjo/TurfWidget/issues/11)
