@@ -4,6 +4,10 @@
 
 **Version history**
 
+0.3.3
+
+* Fixed dead widget after Turf launch followed by orientation change. [#9](https://github.com/andjo/TurfWidget/issues/9)
+
 0.3.2
 
 * Added option to disable auto update. [#8](https://github.com/andjo/TurfWidget/issues/8)
