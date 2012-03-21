@@ -1,6 +1,6 @@
 # Welcome to the TurfWidget wiki!
 
-[Download](https://github.com/andjo/TurfWidget/downloads)
+## [Download](https://github.com/andjo/TurfWidget/downloads)
 
 **Version history**
 
