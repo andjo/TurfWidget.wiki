@@ -4,6 +4,13 @@
 
 **Version history**
 
+0.3.4
+
+* Now does network communication in separate thread to not block the UI.
+* Update API levels to latest. [#5](https://github.com/andjo/TurfWidget/issues/5)
+* Suport resizing widget. [#11](https://github.com/andjo/TurfWidget/issues/11)
+* Show progress indicator while refreshing. [#12](https://github.com/andjo/TurfWidget/issues/12)
+
 0.3.3
 
 * Fixed dead widget after Turf launch followed by orientation change. [#9](https://github.com/andjo/TurfWidget/issues/9)
