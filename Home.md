@@ -4,6 +4,12 @@
 
 **Version history**
 
+0.3.5
+
+* Updated for server name change from turfa.se to turfgame.com.
+* Move running Turf application to front without loading screen. Available from Honeycomb. Fixes [#3](https://github.com/andjo/TurfWidget/issues/3).
+This requires system permissions to list and reorder tasks.
+
 0.3.4
 
 * Show progress indicator while refreshing. [#12](https://github.com/andjo/TurfWidget/issues/12)
