@@ -4,6 +4,10 @@
 
 **Version history**
 
+0.3.6
+
+* Changed app id and also published on Google Play.
+
 0.3.5
 
 * Updated for server name change from turfa.se to turfgame.com.
