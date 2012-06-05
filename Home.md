@@ -4,6 +4,13 @@
 
 **Version history**
 
+0.3.7
+
+* Start Turf  also when there is an error message. Fixes [#20](https://github.com/andjo/TurfWidget/issues/20)
+* Fix for failure to start Turf on some occasions. [#21](https://github.com/andjo/TurfWidget/issues/21)
+* New application icon
+* Added widget preview image (Android >3.0)
+
 0.3.6
 
 * Changed app id and also published on Google Play.
