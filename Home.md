@@ -4,6 +4,14 @@
 
 **Version history**
 
+0.3.9
+
+* Atempt to handle invalid XML from turfgame.com when user own zones with unusual characters (åäö) in their name.
+
+0.3.8
+
+* Also start donation version of Turf if installed.
+
 0.3.7
 
 * Start Turf  also when there is an error message. Fixes [#20](https://github.com/andjo/TurfWidget/issues/20)
