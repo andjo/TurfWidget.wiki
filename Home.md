@@ -4,6 +4,10 @@
 
 **Version history**
 
+0.3.10
+
+* Added status notifications. (optional) [#15](https://github.com/andjo/TurfWidget/issues/15)
+
 0.3.9
 
 * Atempt to handle invalid XML from turfgame.com when user own zones with unusual characters (åäö) in their name.
