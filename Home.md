@@ -4,6 +4,10 @@
 
 **Version history**
 
+0.3.11
+
+* Updated for new API location.
+
 0.3.10
 
 * Added status notifications. (optional) [#15](https://github.com/andjo/TurfWidget/issues/15)
