@@ -4,6 +4,11 @@
 
 **Version history**
 
+0.3.12 (2013-01-27):
+
+* Basic support for lock screen in Android 4.2.
+* Update for upcoming server API changes.
+
 0.3.11
 
 * Updated for new API location.
