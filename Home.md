@@ -1,8 +1,12 @@
 # Welcome to the TurfWidget wiki!
 
-## [Download](https://github.com/andjo/TurfWidget/downloads)
+## [Download from Play](https://play.google.com/store/apps/details?id=com.turfgame.widget)
 
 **Version history**
+
+0.3.13 (2013-06-15):
+
+* Minor improvements to error messages caused by failing API server.
 
 0.3.12 (2013-01-27):
 
