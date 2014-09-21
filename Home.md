@@ -7,8 +7,9 @@
 0.4 (2014-09-21):
 
 * New design, and a setting to switch between new and old design. (_Drassen_)
+* Settings can now also be accessed through a launcher icon. (_Drassen_)
 * New application icon. (_Drassen_)
-* Updated to follow changed terminology in Turf application. (E.g. "P" for current score). (_Drassen_)
+* Updated to follow changed terminology in Turf application (e.g. "P" for current score). (_Drassen_)
 * Changed to JSON API version 4 for server requests. (_Drassen_)
 * Fixed [#23](https://github.com/andjo/TurfWidget/issues/23). Dismissing notification didn't work as intended on Android 4.3 or newer.
 * Several minor internal changes.
