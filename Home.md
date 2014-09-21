@@ -4,6 +4,15 @@
 
 **Version history**
 
+0.4 (2014-09-21):
+
+* New design and a setting to switch between new and old design.
+* Changed to JSON API version 4 for server requests.
+* New application icon.
+* Updated to follow changed terminology in Turf application. (E.g. "P" for current score).
+* Fixed [#23](https://github.com/andjo/TurfWidget/issues/15)
+* ...
+
 0.3.13 (2013-06-15):
 
 * Minor improvements to error messages caused by failing API server.
