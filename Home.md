@@ -10,7 +10,7 @@
 * New application icon. (Drassen)
 * Updated to follow changed terminology in Turf application. (E.g. "P" for current score). (Drassen)
 * Changed to JSON API version 4 for server requests. (Drassen)
-* Fixed [#23](https://github.com/andjo/TurfWidget/issues/15)
+* Fixed [#23](https://github.com/andjo/TurfWidget/issues/23)
 * Several minor internal changes.
 
 All major changes in this release was contributed by Drassen.
