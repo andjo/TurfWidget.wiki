@@ -6,12 +6,14 @@
 
 0.4 (2014-09-21):
 
-* New design and a setting to switch between new and old design.
-* Changed to JSON API version 4 for server requests.
-* New application icon.
-* Updated to follow changed terminology in Turf application. (E.g. "P" for current score).
+* New design, and a setting to switch between new and old design. (Drassen)
+* New application icon. (Drassen)
+* Updated to follow changed terminology in Turf application. (E.g. "P" for current score). (Drassen)
+* Changed to JSON API version 4 for server requests. (Drassen)
 * Fixed [#23](https://github.com/andjo/TurfWidget/issues/15)
-* ...
+* Several minor internal changes.
+
+All major changes in this release was contributed by Drassen.
 
 0.3.13 (2013-06-15):
 
@@ -32,7 +34,7 @@
 
 0.3.9
 
-* Atempt to handle invalid XML from turfgame.com when user own zones with unusual characters (åäö) in their name.
+* Attempt to handle invalid XML from turfgame.com when user own zones with unusual characters (åäö) in their name.
 
 0.3.8
 
