@@ -4,6 +4,12 @@
 
 **Version history**
 
+0.4.1 (2017-03-06):
+
+* Removed account permission. (avoiding privacy policy)
+* Use Email input type for account. Fixes [#22](https://github.com/andjo/TurfWidget/issues/22)
+* Minor stuff.
+
 0.4 (2014-09-21):
 
 * New design, and a setting to switch between new and old design. (_Drassen_)
